@@ -1,0 +1,6 @@
+product_id,product_name,category,price,stock_quantity
+1,Laptop,Electronics,999.99,50
+2,Smartphone,Electronics,599.99,100
+3,Desk Chair,Furniture,150.00,200
+4,T-Shirt,Clothing,19.99,500
+5,Coffee Maker,Home,75.50,30

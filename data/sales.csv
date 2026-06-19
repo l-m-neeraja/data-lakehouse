@@ -1,0 +1,4 @@
+transaction_id,customer_id,product_id,timestamp,amount
+T001,1,1,2023-11-01T10:00:00Z,999.99
+T002,2,4,2023-11-01T10:05:00Z,39.98
+T003,5,2,2023-11-01T10:15:00Z,599.99

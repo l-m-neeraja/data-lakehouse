@@ -1,0 +1,4 @@
+customer_id,name,email,last_updated_date
+5,Eve Davis,eve.new@example.com,2023-10-01
+6,Frank Miller,frank@example.com,2023-10-02
+1001,Grace Hopper,grace@example.com,2023-10-03
