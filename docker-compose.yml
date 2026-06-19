@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   spark-master:
-    image: bitnami/spark:3.5.0
+    image: bitnami/spark:latest
     command: bin/spark-class org.apache.spark.deploy.master.Master
     ports:
       - "8080:8080"
@@ -13,7 +13,7 @@ services:
       - SPARK_RPC_ENCRYPTION_ENABLED=no
 
   spark-worker:
-    image: bitnami/spark:3.5.0
+    image: bitnami/spark:latest
     command: bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
     depends_on:
       - spark-master
